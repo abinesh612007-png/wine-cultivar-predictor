@@ -1,0 +1,48 @@
+{
+  "features": [
+    "alcohol",
+    "flavanoids",
+    "color_intensity",
+    "proline",
+    "malic_acid",
+    "alcalinity_of_ash"
+  ],
+  "classes": [
+    "Cultivar 0",
+    "Cultivar 1",
+    "Cultivar 2"
+  ],
+  "accuracy": 0.9722,
+  "ranges": {
+    "alcohol": {
+      "min": 11.03,
+      "max": 14.83,
+      "mean": 13.0
+    },
+    "flavanoids": {
+      "min": 0.34,
+      "max": 5.08,
+      "mean": 2.03
+    },
+    "color_intensity": {
+      "min": 1.28,
+      "max": 13.0,
+      "mean": 5.06
+    },
+    "proline": {
+      "min": 278.0,
+      "max": 1680.0,
+      "mean": 746.89
+    },
+    "malic_acid": {
+      "min": 0.74,
+      "max": 5.8,
+      "mean": 2.34
+    },
+    "alcalinity_of_ash": {
+      "min": 10.6,
+      "max": 30.0,
+      "mean": 19.49
+    }
+  }
+}
